@@ -20,7 +20,7 @@ Get the latest version from **[Releases](../../releases/latest)**:
 | Linux (any distribution, X11) | `Bridge-x.y.z-linux-x64.AppImage` (make it executable, then run) |
 | Linux (Ubuntu, Debian, Mint) | `Bridge-x.y.z-linux-amd64.deb` |
 
-The app is in English, or in Lithuanian if your computer's language is Lithuanian.
+The app is in English, Lithuanian or Russian: it follows your computer's language.
 
 ## How to use
 
